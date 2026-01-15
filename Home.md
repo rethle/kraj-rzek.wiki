@@ -1,4 +1,3 @@
-Welcome to the kraj-rzek wiki!
 # Kampania Kraju Rzek: Spis treści
 1. Wiadomości wstępne
 2. Teraźniejszość
