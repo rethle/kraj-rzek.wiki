@@ -17,6 +17,9 @@ Początkowo jednak konflikt był dla mieszkańców Północy pasmem nieszczęś�
 
 Do bitwy rozstrzygającej losy pierwszego etapu wojny miało dojść pod górą Morną. Klęska wojsk sojuszniczych mających za plecami rzekę oznaczałaby ich zgubę i koniec niezależności księstw Faneronu.
 
-Tak też zdawało tamtego dnia. Armie książąt, przygotowane, by stawiać opór do samego końca, 
+Niespodziewanie jednak pierwsze uderzenie orczych wojsk zostało odparte przez szarżę pikinierów pochodzących z zachodu kraju. Groźba rozbicia szyków jego wojsk zmusiła Anraga I do skierowania do ataku swojej elitarnej, ciężkiej kawalerii. Odniosła ona jednak ciężkie straty, z czego wielu jeźdźców poległo jeszcze przed rozpoczęciem walki w zwarciu, nadziawszy się na długie włócznie obrońców.
+
+Związany w walce wręcz konny oddział króla Danmaru nie był już w stanie ochraniać jego flanki. Spostrzegłszy to, 
+
 
 [^1]: Warto zauważyć, że kultura terenów miejskich i wiejskich przez długi czas pozostawała odrębna, choć osadzona w podobnym systemie wartości.
