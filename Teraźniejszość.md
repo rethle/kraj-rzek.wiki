@@ -1,1 +1,0 @@
-TYRANIA JEST ZŁA JAK COŚ ikr
