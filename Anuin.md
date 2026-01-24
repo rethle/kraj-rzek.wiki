@@ -1,1 +1,0 @@
-*Niestety nic tu na razie nie ma*
