@@ -45,7 +45,7 @@ Z czasem jednak egalitaryzm leżący u założeń systemu rydhaskiego osłabł. 
 
 Pomimo oczekiwań obywateli Zgromadzenie nie było w stanie sprostać tym wyzwaniom. Zmagając się z jednej strony z opozycją kompanii handlowych (które w niechlubny sposób zapewniały sobie reprezentację) i dawnej arystokracji, a z drugiej z walkami wewnętrznymi, stronnictwa mieszczańsko-wiejskie nie były w stanie przeprowadzić reform. Z latami rosło niezadowolenie społeczeństwa, które czuło się oszukane przez system parlamentarny.
 
-W warunkach postępującej apatii Faerończyków do głosu powstało stronnictwo redytystów[^4]. Postulowało ono odrzucenie systemu parlamentarnego i powrót do mitycznych korzeni narodu, które widzieli w legendarnej już monarchii. Przez długi czas pozostawali oni jednak na marginesie polityki: bogatą neoarystokrację[^5] odrzucał ich rewolucyjny charakter, zaś dla większości mieszczan ich rozważania były oderwane od rzeczywistości.
+W warunkach postępującej apatii Faerończyków powstało stronnictwo Sztandaru Szarego Wilka (ulfurystów[^4]). Postulowało ono odrzucenie systemu parlamentarnego i powrót do mitycznych korzeni narodu, które widzieli w legendarnej już monarchii. Przez długi czas pozostawali oni jednak na marginesie polityki: bogatą neoarystokrację[^5] odrzucał ich rewolucyjny charakter, zaś dla większości mieszczan ich rozważania były oderwane od rzeczywistości.
 
 
 ## …i starzy nieprzyjaciele
@@ -55,16 +55,16 @@ Pomimo wymienionych problemów Faeron pozostawał silnym graczem na arenie międ
 
 ## Wrzenie, wrzenie w Rydhadze
 
-Utrata kluczowego kraju związkowego spowodowało wszechobecne oburzenie. Poczucie upokorzenia wśród mieszkańców Faeronu potęgowało tylko ich bolączki związane z kiepską sytuacją ekonomiczną. Także wysoko urodzeni i bogaci nie widzieli już pożytku z systemu parlamentarnego, który woleliby zastąpić inną formą rządów, gwarantującą im lepszą reprezentację ich interesów. Pośród tych zawirowań do głosu dochodzili niegdyś ignorowani redytyści. Faworyzowani przez neoarystokrację, która chciała posłużyć się nimi w celu osiągnięcia swoich celów ekonomicznych, byli w stanie dotrzeć do znacznie większej grupy odbiorców.
+Utrata kluczowego kraju związkowego spowodowało wszechobecne oburzenie. Poczucie upokorzenia wśród mieszkańców Faeronu potęgowało tylko ich bolączki związane z kiepską sytuacją ekonomiczną. Także wysoko urodzeni i bogaci nie widzieli już pożytku z systemu parlamentarnego, który woleliby zastąpić inną formą rządów, gwarantującą im lepszą reprezentację ich interesów. Pośród tych zawirowań do głosu dochodzili niegdyś ignorowani ulfuryści. Faworyzowani przez neoarystokrację, która chciała posłużyć się nimi w celu osiągnięcia swoich celów ekonomicznych, byli w stanie dotrzeć do znacznie większej grupy odbiorców.
 
-Z punktu widzenia redytystów winę za pogarszające się warunki życia ponosiły obce mocarstwa wyzyskujące Faenor oraz zagraniczni szpiedzy, którzy razem powstrzymywali kraj przed zrealizowaniem swojego pełnego potencjału. O współpracę z tymi ostatnimi obwiniali oni także słabnące na przestrzeni dekad stronnictwo reformatorów, które ich zdaniem pozwalało na opisane już rozkradanie państwa.
+Z punktu widzenia ulfurystów winę za pogarszające się warunki życia ponosiły obce mocarstwa wyzyskujące Faenor oraz zagraniczni szpiedzy, którzy razem powstrzymywali kraj przed zrealizowaniem swojego pełnego potencjału. O współpracę z tymi ostatnimi obwiniali oni także słabnące na przestrzeni dekad stronnictwo reformatorów, które ich zdaniem pozwalało na opisane już rozkradanie państwa.
 
-Ich hasła trafiły na podatny grunt. W następnych wyborach weszli oni do Zgromadzenia jako kluczowy koalicjant Unii Handlu; w kolejnych stali się największym ze stronnictw. Nie zwlekając na zmianę klimatu politycznego, redytyści dokonali przy bezczynności arystokracji legalnego zamachu stanu, stając się *de facto* jedyną siłą w państwie.
+Ich hasła trafiły na podatny grunt. W następnych wyborach weszli oni do Zgromadzenia jako kluczowy koalicjant Unii Handlu; w kolejnych stali się największym ze stronnictw. Nie zwlekając na zmianę klimatu politycznego, ulfuryści dokonali przy bezczynności arystokracji legalnego zamachu stanu, stając się *de facto* jedyną siłą w państwie.
 
 
 ## Nowy, wspaniały Faeron
 
-Władający Faeronem redytyści za pierwszorzędny cel stawiali sobie uczynienie go “znowu wielkim” w myśl mitycznego Królestwa Fareonu. Nie było to możliwe, gdy znaczna część kraju pozostawała pod okupacją obcego państwa. W związku z tym rozpoczęli oni intensywnie rozwijać armię, która od czasów bitwy pod [[Kora|Korą]] straciła na swojej dawnej renomie. Pomimo ich starań i współpracy neoarystokracji, wojska nie udało się zreformować tak, by samodzielnie było w stanie rzucić wyzwanie orczej monarchii.
+Władający Faeronem ulfuryści za pierwszorzędny cel stawiali sobie uczynienie go “znowu wielkim” w myśl mitycznego Królestwa Fareonu. Nie było to możliwe, gdy znaczna część kraju pozostawała pod okupacją obcego państwa. W związku z tym rozpoczęli oni intensywnie rozwijać armię, która od czasów bitwy pod [[Kora|Korą]] straciła na swojej dawnej renomie. Pomimo ich starań i współpracy neoarystokracji, wojska nie udało się zreformować tak, by samodzielnie było w stanie rzucić wyzwanie orczej monarchii.
 
 Niespodziewanie los ułatwił im realizację planów. Danmar po nagłej śmierci Irgona II pogrążyło się w walce o sukcesję, co zmusiło część stacjonujących w Wezji wojsk do wymarszu. Nowi włodarze Północy nie czekali na dalszy rozwój wydarzeń. Witane kwiatami przez ludność kraju wojska szybko go wyzwoliły mimo oporu okupanta.
 
@@ -73,7 +73,7 @@ Oprócz tego, poziom życia wielu osób realnie się podniósł. Inwestycje komp
 
 ## Nikt się tego nie spodziewał
 
-Wobec przeciągającej się wojny domowej w kraju orków przywódcy redytystów rozkazali naczelnemu dowództwu nakreślić plany inwazji na ich terytoria. Było to ściśle tajne — choć na wyzwolenie Wezji społeczeństwo zareagowało wiwatami, większość nadal nie popierała ataku na obce państwa. 
+Wobec przeciągającej się wojny domowej w kraju orków przywódcy ulfurystów rozkazali naczelnemu dowództwu nakreślić plany inwazji na ich terytoria. Było to ściśle tajne — choć na wyzwolenie Wezji społeczeństwo zareagowało wiwatami, większość nadal nie popierała ataku na obce państwa. 
 
 Pretekstu dostarczył incydent, podczas którego oddział walczący po jednej ze stron konfliktu w Danmarze złupił osadę na granicy z Faenorem. Rozpoczęła się roczna wojna, w wyniku której armie Północy podbiły znaczną część dawnego państwa orków, a na jego pozostałościach osadziły jednego z walczących w wojnie domowej kandydatów na tron. Jego niewielkie królestwo, wewnętrznie słabe i spustoszone kilkuletnimi walkami, nie było w stanie konkurować z nową potęgą państwa, które przyjęło nazwę **Wielkiego Faenoru**.
 
@@ -101,6 +101,6 @@ xoxo
 
 [^3]: Dość powiedzieć, że w jednej z początkowych bitew wojny poległo niemal całe rycerstwo księstwa położonego w centralnej części kraju.
 
-[^4]: (Od łac. reditus, powrót — być może zmienię tą nazwę w przyszłości. Nie wiem, czy chcę, żeby jedno z bardziej istotnych stronnictw tej kampanii budziło skojarzenia z redditem lol)
+[^4]: Od isl. úlfur - wilk.
 
 [^5]: Neoarystokracja — warstwa społeczna powstała z połączenia dawnej arystokracji i nowowzbogaconych pionierów kompanii handlowych oraz manufaktur.
