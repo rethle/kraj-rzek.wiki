@@ -52,6 +52,18 @@ Artystyczną sielankę Haryjczyków może w przyszłości przerwać kilkadziesi�
 
 Zamieściłem w tym opisie nazwy tylu ludów, że po prostu podlinkuję tutaj [stronę](https://2e.aonprd.com/Ancestries.aspx) z nimi wszystkimi. 
 
+## (Cesarstwo) Aznor [AZ]
+- Związek wielu miast
+- Na czele każdego miasta stoi jakiś wpływowy ród (ludzki lub elficki)
+- Trzy najważniejsze rody: Kwintylowie, Arenidzi, Uwarowie
+- Społeczeństwo feudalne dla rodów i ludzi poniżej poziomu “właściciela miasta”, powyżej zhierarchizowane społeczeństwo plutokratyczno-arystokratyczne
+- W miastach całkiem dobrze się żyje, mieszczanie traktowani jako “pracownicy mera”
+- Na wsi gorzej, stosunki feudalne (drobna szlachta—chłopi)
+- Na czele rodów cesarz wybierany dożywotnio spośród wielkich rodów
+- Każdy ród utrzymuje swoją armię, ma obowiązek służyć w razie wojny cesarzowi
+- Ministrowie wybierani przez cesarza, podlegają Zgromadzeniu Rodów
+- W przeszłości wojny z Eronidami oraz Harią, obecnie Aznor głównie handluje ze Wschodem, ewentualna ekspansja prowadzona jest w kierunku zachodnim.
+
 ## Inne państwa…
 …istnieją w tym świecie, ale raczej nie odwiedzicie ich za tej kampanii. Opisywanie ich zajęłoby mi za dużo czasu, więc musicie się zadowolić powyższą piątką.
 
